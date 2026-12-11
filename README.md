@@ -24,9 +24,10 @@ npm run add-user -- tenmoi --delete     # xoá tài khoản
 
 ## Deploy lên Render
 
-1. New → **Blueprint** → chọn repo này. Render đọc `render.yaml`: Node, `npm start`, ổ đĩa 1 GB gắn ở `/var/data`.
+1. New → **Blueprint** → chọn repo này. Render đọc `render.yaml` và tạo gói **Free**, không tốn tiền.
 2. Ở mục Environment, điền `TEAMSOCLO_API_KEY`. `SESSION_SECRET` được Render tự sinh.
-3. Nếu dùng gói Free thì gói này không có ổ đĩa. Khi đó hãy xoá khối `disk` trong `render.yaml` và đổi `plan: free`. Điểm trên máy chủ sẽ mất mỗi lần Render khởi động lại, nhưng trình duyệt vẫn giữ bản sao và tự đồng bộ lại.
+3. Gói Free không có ổ đĩa: điểm trên máy chủ mất mỗi lần site khởi động lại, nhưng trình duyệt vẫn giữ bản sao và tự đồng bộ lại. Site không ai vào 15 phút sẽ tự tắt, lần vào sau phải chờ khoảng 30–60 giây.
+4. Muốn lưu điểm chắc chắn: đổi sang `plan: starter` (khoảng $7/tháng), thêm khối `disk` (mountPath `/var/data`, $0.25/GB/tháng) và đặt `DATA_DIR=/var/data/store`.
 
 | Biến | Mặc định | Ý nghĩa |
 |---|---|---|

@@ -2,7 +2,7 @@ services:
   - type: web
     name: hoctienganh10diem
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm ci --omit=dev
     startCommand: npm start
     healthCheckPath: /login
@@ -13,9 +13,3 @@ services:
         sync: false
       - key: SESSION_SECRET
         generateValue: true
-      - key: DATA_DIR
-        value: /var/data/store
-    disk:
-      name: data
-      mountPath: /var/data
-      sizeGB: 1
