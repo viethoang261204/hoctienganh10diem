@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Đăng nhập · Ôn thi VSTEP B1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-wrap">
+    <section class="login-sheet">
+      <div class="login-side">
+        <span class="brand-mark">B1</span>
+        <h1>Ôn thi VSTEP</h1>
+        <p>English File Pre-intermediate · Units 7–12</p>
+        <div class="login-note">Nghe · Nói · Đọc · Viết<br><span>chấm như phòng thi.</span></div>
+      </div>
+      <form class="login-form" method="post" action="/api/login" autocomplete="on">
+        <div class="phase">Đăng nhập</div>
+        <h2>Vào phòng ôn tập</h2>
+        {{ERROR}}
+        <label for="u">Tên đăng nhập</label>
+        <input id="u" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64" autofocus>
+        <label for="p">Mật khẩu</label>
+        <input id="p" name="password" type="password" autocomplete="current-password" required maxlength="200">
+        <button class="btn" type="submit">Đăng nhập</button>
+        <p class="login-help">Chưa có tài khoản? Liên hệ giáo viên để được cấp.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

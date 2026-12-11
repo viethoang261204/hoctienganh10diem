@@ -1,0 +1,21 @@
+{
+  "name": "hoctienganh10diem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ôn thi VSTEP B1 – 4 kỹ năng, chấm bằng AI (Claude) qua máy chủ, có đăng nhập.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "add-user": "node scripts/add-user.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0"
+  }
+}

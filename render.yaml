@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: hoctienganh10diem
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /login
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TEAMSOCLO_API_KEY
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATA_DIR
+        value: /var/data/store
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1

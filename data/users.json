@@ -1,0 +1,10 @@
+{
+  "tranthailam": {
+    "salt": "a28df55ecf829ba9e8f3ddc5f553586b",
+    "hash": "866ea1a548aa0b2130b1f79e5fc8a7a45278715d326989938f16afd179a0041d360f4c440511a9e9b0403f3efe725289f1e620dbb6546980b9ac564e7ede22ed"
+  },
+  "viethoang": {
+    "salt": "8e035711852fba4f1dddf52427b52a60",
+    "hash": "0666d36b4defb6571ab42ef498d7a831fb6b39fd1897de9d20c0ffdda91a3f6cd86bb13516f1a4828e715d5c115a5fd9e1239cff6763f5d180fcbce69dbde70b"
+  }
+}
